@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopHub - Online Shopping Made Easy</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <div class="logo">
+                    <h1>ShopHub</h1>
+                </div>
+                <nav class="nav-menu">
+                    <a href="index.html" class="active">Home</a>
+                    <a href="#categories">Categories</a>
+                    <a href="#deals">Deals</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+                <div class="nav-right">
+                    <input type="text" class="search-box" placeholder="Search products...">
+                    <a href="cart.html" class="cart-icon">🛒 Cart</a>
+                    <a href="login.html" class="login-btn">Login</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Welcome to ShopHub</h2>
+            <p>Discover millions of products at unbeatable prices</p>
+            <button class="cta-btn">Shop Now</button>
+        </div>
+    </section>
+
+    <!-- Flash Deal Banner -->
+    <section class="flash-deal">
+        <div class="container">
+            <div class="flash-header">
+                <h3>⚡ Flash Deal - Limited Time Only!</h3>
+                <p class="timer">Ends in: 02:34:15</p>
+            </div>
+            <div class="products-grid">
+                <div class="flash-product">
+                    <img src="https://via.placeholder.com/200?text=Smartphone" alt="Smartphone">
+                    <h4>Latest Smartphone</h4>
+                    <p class="price">
+                        <span class="original">$599</span>
+                        <span class="discount">$399</span>
+                    </p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+                <div class="flash-product">
+                    <img src="https://via.placeholder.com/200?text=Laptop" alt="Laptop">
+                    <h4>Pro Laptop</h4>
+                    <p class="price">
+                        <span class="original">$1299</span>
+                        <span class="discount">$899</span>
+                    </p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+                <div class="flash-product">
+                    <img src="https://via.placeholder.com/200?text=Headphones" alt="Headphones">
+                    <h4>Wireless Headphones</h4>
+                    <p class="price">
+                        <span class="original">$199</span>
+                        <span class="discount">$99</span>
+                    </p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+                <div class="flash-product">
+                    <img src="https://via.placeholder.com/200?text=Camera" alt="Camera">
+                    <h4>4K Camera</h4>
+                    <p class="price">
+                        <span class="original">$899</span>
+                        <span class="discount">$599</span>
+                    </p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="categories">
+        <div class="container">
+            <h2>Shop by Category</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <img src="https://via.placeholder.com/150?text=Electronics" alt="Electronics">
+                    <h3>Electronics</h3>
+                </div>
+                <div class="category-card">
+                    <img src="https://via.placeholder.com/150?text=Fashion" alt="Fashion">
+                    <h3>Fashion</h3>
+                </div>
+                <div class="category-card">
+                    <img src="https://via.placeholder.com/150?text=Home" alt="Home & Living">
+                    <h3>Home & Living</h3>
+                </div>
+                <div class="category-card">
+                    <img src="https://via.placeholder.com/150?text=Sports" alt="Sports">
+                    <h3>Sports</h3>
+                </div>
+                <div class="category-card">
+                    <img src="https://via.placeholder.com/150?text=Beauty" alt="Beauty">
+                    <h3>Beauty</h3>
+                </div>
+                <div class="category-card">
+                    <img src="https://via.placeholder.com/150?text=Books" alt="Books">
+                    <h3>Books</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section id="deals" class="featured-products">
+        <div class="container">
+            <h2>Featured Products</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/200?text=Product+1" alt="Product">
+                        <span class="badge">-25%</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>Premium Product 1</h4>
+                        <p class="description">High quality product with best features</p>
+                        <div class="rating">⭐⭐⭐⭐⭐ (128 reviews)</div>
+                        <p class="price">
+                            <span class="original">$150</span>
+                            <span class="discount">$112.50</span>
+                        </p>
+                        <button class="add-btn" onclick="addToCart('Product 1', 112.50)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/200?text=Product+2" alt="Product">
+                        <span class="badge">-30%</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>Premium Product 2</h4>
+                        <p class="description">Top rated item with great quality</p>
+                        <div class="rating">⭐⭐⭐⭐ (95 reviews)</div>
+                        <p class="price">
+                            <span class="original">$200</span>
+                            <span class="discount">$140</span>
+                        </p>
+                        <button class="add-btn" onclick="addToCart('Product 2', 140)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/200?text=Product+3" alt="Product">
+                        <span class="badge">-15%</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>Premium Product 3</h4>
+                        <p class="description">Bestseller with excellent ratings</p>
+                        <div class="rating">⭐⭐⭐⭐⭐ (256 reviews)</div>
+                        <p class="price">
+                            <span class="original">$250</span>
+                            <span class="discount">$212.50</span>
+                        </p>
+                        <button class="add-btn" onclick="addToCart('Product 3', 212.50)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/200?text=Product+4" alt="Product">
+                        <span class="badge">-40%</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>Premium Product 4</h4>
+                        <p class="description">Amazing deal - limited stock</p>
+                        <div class="rating">⭐⭐⭐⭐ (182 reviews)</div>
+                        <p class="price">
+                            <span class="original">$300</span>
+                            <span class="discount">$180</span>
+                        </p>
+                        <button class="add-btn" onclick="addToCart('Product 4', 180)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/200?text=Product+5" alt="Product">
+                        <span class="badge">-20%</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>Premium Product 5</h4>
+                        <p class="description">Customer favorite item</p>
+                        <div class="rating">⭐⭐⭐⭐⭐ (341 reviews)</div>
+                        <p class="price">
+                            <span class="original">$175</span>
+                            <span class="discount">$140</span>
+                        </p>
+                        <button class="add-btn" onclick="addToCart('Product 5', 140)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/200?text=Product+6" alt="Product">
+                        <span class="badge">-35%</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>Premium Product 6</h4>
+                        <p class="description">Premium quality guaranteed</p>
+                        <div class="rating">⭐⭐⭐⭐⭐ (203 reviews)</div>
+                        <p class="price">
+                            <span class="original">$280</span>
+                            <span class="discount">$182</span>
+                        </p>
+                        <button class="add-btn" onclick="addToCart('Product 6', 182)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promotional Banner -->
+    <section class="promo-banner">
+        <div class="container">
+            <div class="promo-content">
+                <h2>Free Shipping on Orders Over $50</h2>
+                <p>Use code: FREESHIP at checkout</p>
+                <button class="cta-btn">Shop Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="trust-section">
+        <div class="container">
+            <div class="trust-items">
+                <div class="trust-item">
+                    <h3>✓ Free Returns</h3>
+                    <p>30-day return policy</p>
+                </div>
+                <div class="trust-item">
+                    <h3>✓ Secure Payment</h3>
+                    <p>100% secure transactions</p>
+                </div>
+                <div class="trust-item">
+                    <h3>✓ Fast Shipping</h3>
+                    <p>2-3 days delivery</p>
+                </div>
+                <div class="trust-item">
+                    <h3>✓ 24/7 Support</h3>
+                    <p>Always here to help</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About Us</h4>
+                    <ul>
+                        <li><a href="#">About ShopHub</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Track Order</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Twitter</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ShopHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - ShopHub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <div class="logo">
+                    <h1>ShopHub</h1>
+                </div>
+                <nav class="nav-menu">
+                    <a href="index.html">Home</a>
+                    <a href="index.html#categories">Categories</a>
+                    <a href="index.html#deals">Deals</a>
+                    <a href="index.html#contact">Contact</a>
+                </nav>
+                <div class="nav-right">
+                    <input type="text" class="search-box" placeholder="Search products...">
+                    <a href="cart.html" class="cart-icon">🛒 Cart</a>
+                    <a href="login.html" class="login-btn">Login</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="index.html">Home</a> > <span>Product Details</span>
+        </div>
+
+        <div class="product-detail-container">
+            <div class="product-images">
+                <div class="main-image">
+                    <img src="https://via.placeholder.com/500?text=Product+Image" alt="Product">
+                </div>
+                <div class="thumbnail-images">
+                    <img src="https://via.placeholder.com/80?text=Thumb+1" alt="Thumb" onclick="changeImage(this.src)">
+                    <img src="https://via.placeholder.com/80?text=Thumb+2" alt="Thumb" onclick="changeImage(this.src)">
+                    <img src="https://via.placeholder.com/80?text=Thumb+3" alt="Thumb" onclick="changeImage(this.src)">
+                    <img src="https://via.placeholder.com/80?text=Thumb+4" alt="Thumb" onclick="changeImage(this.src)">
+                </div>
+            </div>
+
+            <div class="product-details">
+                <h1>Premium Product - Sample Item</h1>
+                
+                <div class="rating-section">
+                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                    <span class="review-count">(342 reviews)</span>
+                    <button class="write-review-btn">Write a Review</button>
+                </div>
+
+                <div class="pricing">
+                    <span class="original-price">$299.99</span>
+                    <span class="sale-price">$199.99</span>
+                    <span class="discount-badge">-33% OFF</span>
+                </div>
+
+                <div class="availability">
+                    <span class="in-stock">✓ In Stock (50+ available)</span>
+                </div>
+
+                <div class="product-description">
+                    <h3>Product Description</h3>
+                    <p>
+                        Experience premium quality with this amazing product. Crafted with attention to detail and using 
+                        the finest materials, this item offers exceptional value and performance. Perfect for professionals 
+                        and enthusiasts alike.
+                    </p>
+                </div>
+
+                <div class="product-specs">
+                    <h3>Specifications</h3>
+                    <table class="specs-table">
+                        <tr>
+                            <td>Brand</td>
+                            <td>ShopHub Premium</td>
+                        </tr>
+                        <tr>
+                            <td>Model</td>
+                            <td>SP-2026</td>
+                        </tr>
+                        <tr>
+                            <td>Color</td>
+                            <td>Black, Silver, Gold</td>
+                        </tr>
+                        <tr>
+                            <td>Weight</td>
+                            <td>500g</td>
+                        </tr>
+                        <tr>
+                            <td>Warranty</td>
+                            <td>2 Years</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="purchase-options">
+                    <div class="color-selector">
+                        <label>Select Color:</label>
+                        <div class="color-options">
+                            <button class="color-btn active" style="background-color: #000;"></button>
+                            <button class="color-btn" style="background-color: #c0c0c0;"></button>
+                            <button class="color-btn" style="background-color: #ffd700;"></button>
+                        </div>
+                    </div>
+
+                    <div class="quantity-selector">
+                        <label for="quantity">Quantity:</label>
+                        <input type="number" id="quantity" value="1" min="1" max="10">
+                    </div>
+
+                    <button class="add-to-cart-btn" onclick="addProductToCart()">Add to Cart</button>
+                    <button class="wishlist-btn">❤️ Add to Wishlist</button>
+                </div>
+
+                <div class="shipping-info">
+                    <h3>Shipping & Returns</h3>
+                    <ul>
+                        <li><strong>Free Shipping</strong> on orders over $50</li>
+                        <li><strong>Estimated Delivery:</strong> 2-3 business days</li>
+                        <li><strong>Returns:</strong> 30-day money-back guarantee</li>
+                        <li><strong>Secure Payment:</strong> 100% secure checkout</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Related Products -->
+        <section class="related-products">
+            <h2>Related Products</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/200?text=Related+1" alt="Product">
+                        <span class="badge">-20%</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>Related Product 1</h4>
+                        <div class="rating">⭐⭐⭐⭐⭐ (89 reviews)</div>
+                        <p class="price">
+                            <span class="original">$150</span>
+                            <span class="discount">$120</span>
+                        </p>
+                        <button class="add-btn" onclick="addToCart('Related Product 1', 120)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/200?text=Related+2" alt="Product">
+                        <span class="badge">-25%</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>Related Product 2</h4>
+                        <div class="rating">⭐⭐⭐⭐ (156 reviews)</div>
+                        <p class="price">
+                            <span class="original">$200</span>
+                            <span class="discount">$150</span>
+                        </p>
+                        <button class="add-btn" onclick="addToCart('Related Product 2', 150)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/200?text=Related+3" alt="Product">
+                        <span class="badge">-15%</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>Related Product 3</h4>
+                        <div class="rating">⭐⭐⭐⭐⭐ (203 reviews)</div>
+                        <p class="price">
+                            <span class="original">$180</span>
+                            <span class="discount">$153</span>
+                        </p>
+                        <button class="add-btn" onclick="addToCart('Related Product 3', 153)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/200?text=Related+4" alt="Product">
+                        <span class="badge">-30%</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>Related Product 4</h4>
+                        <div class="rating">⭐⭐⭐⭐⭐ (267 reviews)</div>
+                        <p class="price">
+                            <span class="original">$220</span>
+                            <span class="discount">$154</span>
+                        </p>
+                        <button class="add-btn" onclick="addToCart('Related Product 4', 154)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About Us</h4>
+                    <ul>
+                        <li><a href="#">About ShopHub</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Track Order</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Twitter</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ShopHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        .breadcrumb {
+            padding: 20px 0;
+            font-size: 14px;
+            color: #666;
+        }
+
+        .breadcrumb a {
+            color: #FFA500;
+            text-decoration: none;
+        }
+
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+        .product-detail-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            margin: 30px 0;
+        }
+
+        .product-images {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .main-image img {
+            width: 100%;
+            border-radius: 8px;
+            border: 1px solid #e0e0e0;
+        }
+
+        .thumbnail-images {
+            display: flex;
+            gap: 10px;
+        }
+
+        .thumbnail-images img {
+            width: 80px;
+            height: 80px;
+            border-radius: 4px;
+            border: 2px solid #ddd;
+            cursor: pointer;
+            transition: border-color 0.3s;
+        }
+
+        .thumbnail-images img:hover {
+            border-color: #FFA500;
+        }
+
+        .product-details h1 {
+            font-size: 28px;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .rating-section {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .stars {
+            font-size: 20px;
+        }
+
+        .review-count {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .write-review-btn {
+            background-color: white;
+            border: 1px solid #FFA500;
+            color: #FFA500;
+            padding: 6px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .write-review-btn:hover {
+            background-color: #FFA500;
+            color: white;
+        }
+
+        .pricing {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .original-price {
+            font-size: 18px;
+            text-decoration: line-through;
+            color: #999;
+        }
+
+        .sale-price {
+            font-size: 28px;
+            color: #FF6B6B;
+            font-weight: bold;
+        }
+
+        .discount-badge {
+            background-color: #FF6B6B;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .in-stock {
+            color: #4CAF50;
+            font-weight: bold;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .product-description,
+        .product-specs,
+        .shipping-info {
+            margin-bottom: 30px;
+        }
+
+        .product-description h3,
+        .product-specs h3,
+        .shipping-info h3 {
+            font-size: 18px;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .product-description p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .specs-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .specs-table tr {
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .specs-table td {
+            padding: 10px 0;
+            color: #666;
+        }
+
+        .specs-table td:first-child {
+            font-weight: bold;
+            width: 30%;
+        }
+
+        .purchase-options {
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .color-selector,
+        .quantity-selector {
+            margin-bottom: 20px;
+        }
+
+        .color-selector label,
+        .quantity-selector label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .color-options {
+            display: flex;
+            gap: 10px;
+        }
+
+        .color-btn {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: 3px solid #ddd;
+            cursor: pointer;
+            transition: border-color 0.3s;
+        }
+
+        .color-btn.active {
+            border-color: #FFA500;
+        }
+
+        .quantity-selector input {
+            width: 80px;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        .add-to-cart-btn,
+        .wishlist-btn {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 10px;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .add-to-cart-btn {
+            background-color: #FFA500;
+            color: white;
+        }
+
+        .add-to-cart-btn:hover {
+            background-color: #FF6B6B;
+        }
+
+        .wishlist-btn {
+            background-color: white;
+            color: #666;
+            border: 1px solid #ddd;
+        }
+
+        .wishlist-btn:hover {
+            background-color: #f0f0f0;
+        }
+
+        .shipping-info ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .shipping-info li {
+            padding: 8px 0;
+            color: #666;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .shipping-info li:last-child {
+            border-bottom: none;
+        }
+
+        .related-products {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            margin: 30px 0;
+        }
+
+        .related-products h2 {
+            font-size: 24px;
+            margin-bottom: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .product-detail-container {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .product-details h1 {
+                font-size: 22px;
+            }
+
+            .sale-price {
+                font-size: 24px;
+            }
+        }
+    </style>
+
+    <script>
+        function changeImage(src) {
+            document.querySelector('.main-image img').src = src;
+        }
+
+        function addProductToCart() {
+            const quantity = parseInt(document.getElementById('quantity').value);
+            const price = 199.99;
+            
+            for (let i = 0; i < quantity; i++) {
+                addToCart('Premium Product - Sample Item', price);
+            }
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
